@@ -10,20 +10,52 @@
 </head>
 <body>
 <main>
-  <h1>Was gibt’s zu essen?</h1>
-
-  <!-- Auswahl von Mensa und Datum. Über die "id" findet das JavaScript ein Element. -->
-  <div class="row">
-    <select id="canteen" aria-label="Mensa"></select>
-    <input id="date" type="date" aria-label="Datum">
-  </div>
-  <div class="row"><input id="search" type="search" placeholder="Gericht suchen" aria-label="Suchen"></div>
-
-  <p><small>Filter antippen: einmal = nur mit, zweimal = ohne. Bei Allergien bitte zusätzlich an der Theke nachfragen.</small></p>
-  <div class="chips" id="chips"></div> <!-- Filterknöpfe, füllt das JavaScript -->
-  <p id="status" role="status"></p>   <!-- Meldungen wie "Lade …" -->
-  <ul id="list"></ul>                 <!-- Gerichte, füllt das JavaScript -->
-
+  <p id="status" role="status">Lade …</p> <!-- Meldungen wie "Lade …" oder Fehler -->
+ 
+  <!-- SEITE 1: Onboarding. Wird nur beim ersten Besuch angezeigt (hidden = versteckt). -->
+  <section id="onboarding" hidden>
+    <h1>Willkommen!</h1>
+    <p>Drei kurze Fragen, damit wir dir passende Gerichte zeigen.</p>
+    <form id="onboardForm">
+      <fieldset>
+        <legend>1. Wie ernährst du dich?</legend>
+        <label><input type="radio" name="diet" value="all" checked> Ich esse alles</label>
+        <label><input type="radio" name="diet" value="vegetarian"> Vegetarisch</label>
+        <label><input type="radio" name="diet" value="vegan"> Vegan</label>
+      </fieldset>
+ 
+      <fieldset>
+        <legend>2. Welche Allergene oder Inhaltsstoffe möchtest du meiden?</legend>
+        <div class="scroll" id="allergenList"></div> <!-- Kästchen füllt das JavaScript -->
+      </fieldset>
+ 
+      <fieldset>
+        <legend>3. Wer bist du?</legend>
+        <label><input type="radio" name="role" value="student" checked> Student</label>
+        <label><input type="radio" name="role" value="employee"> Mitarbeiter</label>
+        <label><input type="radio" name="role" value="guest"> Gast</label>
+      </fieldset>
+ 
+      <button>Los geht’s</button>
+    </form>
+  </section>
+ 
+  <!-- SEITE 2: Hauptseite mit dem Speiseplan. -->
+  <section id="app" hidden>
+    <h1>Was gibt’s zu essen?</h1>
+    <p><small id="profileInfo"></small><button type="button" class="link" id="editProfile">Profil ändern</button></p>
+ 
+    <div class="row">
+      <select id="canteen" aria-label="Mensa"></select>
+      <input id="date" type="date" aria-label="Datum">
+    </div>
+    <div class="row"><input id="search" type="search" placeholder="Gericht suchen" aria-label="Suchen"></div>
+ 
+    <p><small>Filter antippen: einmal = nur mit, zweimal = ohne. Bei Allergien bitte zusätzlich an der Theke nachfragen.</small></p>
+    <div class="chips" id="chips"></div> <!-- Filterknöpfe, füllt das JavaScript -->
+    <ul id="list"></ul>                 <!-- Gerichte, füllt das JavaScript -->
+  </section>
+ 
   <details>
     <summary>API-Adresse ändern</summary>
     <form class="row" id="form">
@@ -36,3 +68,4 @@
 <script src="script.js"></script>
 </body>
 </html>
+ 

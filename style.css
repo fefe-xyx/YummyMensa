@@ -1,32 +1,42 @@
 /* CSS legt fest, WIE die Seite aussieht. */
-
+ 
 /* Farben einmal benennen und überall wiederverwenden */
 :root { color-scheme: light; --bg: #e9f0ee; --plate: #fff; --ink: #15302c; --muted: #526b66; --accent: #f2b632; }
-
+ 
 /* Andere Farben, wenn das Gerät im Dunkelmodus ist */
 @media (prefers-color-scheme: dark) {
   :root { color-scheme: dark; --bg: #10201e; --plate: #1a302d; --ink: #eaf3f1; --muted: #a3bbb6; }
 }
-
+ 
 * { box-sizing: border-box; } /* Rahmen und Innenabstand zählen zur Breite */
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 "Bricolage Grotesque", system-ui, sans-serif; }
 main { max-width: 40rem; margin: auto; padding: 1.5rem 1rem; } /* schmale, zentrierte Spalte */
 h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 1rem; border-bottom: .4rem solid var(--accent); }
-
+ 
 /* Eingabefelder und Knöpfe */
 .row { display: flex; gap: .5rem; margin-bottom: .75rem; } /* nebeneinander */
 select, input, button { font: inherit; padding: .6rem .8rem; border-radius: .5rem; border: 1px solid var(--muted); background: var(--plate); color: var(--ink); }
 select, input { flex: 1; min-width: 0; } /* füllen den freien Platz */
 button { background: var(--accent); color: #15302c; border-color: var(--accent); font-weight: 700; cursor: pointer; }
 summary { cursor: pointer; margin-bottom: .75rem; }
-
+ 
 /* Filterknöpfe: data-s ist 0 (aus), 1 (nur mit) oder 2 (ohne) */
 .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
 .chips button { background: var(--plate); color: var(--ink); border-color: var(--muted); font-weight: 400; padding: .25rem .7rem; }
 .chips button[data-s="1"] { background: var(--accent); color: #15302c; }
 .chips button[data-s="2"] { text-decoration: line-through; border: 2px dashed var(--ink); }
-
+ 
 /* Liste der Gerichte */
 ul { list-style: none; padding: 0; }
 li { background: var(--plate); border-radius: 1rem; padding: .8rem 1rem; margin-bottom: .6rem; display: flex; justify-content: space-between; gap: 1rem; }
 small { display: block; color: var(--muted); }
+ 
+/* Onboarding-Formular */
+[hidden] { display: none !important; } /* "hidden" soll immer verstecken */
+fieldset { border: 0; padding: 0; margin: 0 0 1.2rem; }
+legend { font-weight: 700; margin-bottom: .4rem; }
+label { display: block; padding: .2rem 0; }
+input[type="radio"], input[type="checkbox"] { padding: 0; accent-color: var(--accent); } /* kleine Auswahlkästchen */
+.scroll { max-height: 14rem; overflow: auto; background: var(--plate); border-radius: .5rem; padding: .5rem .8rem; } /* scrollbare Liste */
+.link { background: none; border: 0; color: var(--ink); text-decoration: underline; padding: 0; font-weight: 400; } /* Knopf sieht aus wie ein Link */
+ 
