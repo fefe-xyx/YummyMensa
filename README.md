@@ -5,8 +5,8 @@
 ## Projektbeschreibung
 
 YummyMensa ist eine Webanwendung, die Studierenden und
-Mitarbeitenden dabei hilft, passende Gerichte in den Mensen
-der Leibniz Universität Hannover zu finden.
+Mitarbeitern dabei hilft, die passenden Gerichte in den Mensen
+der Leibniz-Universität Hannover zu finden.
 
 Der Fokus liegt insbesondere auf Personen mit bestimmten
 Ernährungsweisen, Allergien und Unverträglichkeiten.
