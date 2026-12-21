@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- HTML legt fest, WAS auf der Seite steht. Das Aussehen steht in style.css, das Verhalten in script.js. -->
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Essensübersicht</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main>
+  <h1>Was gibt’s zu essen?</h1>
+
+  <!-- Auswahl von Mensa und Datum. Über die "id" findet das JavaScript ein Element. -->
+  <div class="row">
+    <select id="canteen" aria-label="Mensa"></select>
+    <input id="date" type="date" aria-label="Datum">
+  </div>
+  <div class="row"><input id="search" type="search" placeholder="Gericht suchen" aria-label="Suchen"></div>
+
+  <p><small>Filter antippen: einmal = nur mit, zweimal = ohne. Bei Allergien bitte zusätzlich an der Theke nachfragen.</small></p>
+  <div class="chips" id="chips"></div> <!-- Filterknöpfe, füllt das JavaScript -->
+  <p id="status" role="status"></p>   <!-- Meldungen wie "Lade …" -->
+  <ul id="list"></ul>                 <!-- Gerichte, füllt das JavaScript -->
+
+  <details>
+    <summary>API-Adresse ändern</summary>
+    <form class="row" id="form">
+      <input id="url" type="url" required aria-label="API-Adresse">
+      <button>Laden</button>
+    </form>
+  </details>
+</main>
+<!-- Das Skript steht am Ende, damit alle Elemente oben schon da sind. -->
+<script src="script.js"></script>
+</body>
+</html>
