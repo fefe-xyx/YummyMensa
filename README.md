@@ -1,6 +1,6 @@
 # YummyMensa
 
-**Gruppe 10: YummyMensa** Felix Saß, Mahmoud Sheiko, Karim Krichen, Ahmed Merchaoui
+**Gruppe 10 - "YummyMensa":** Felix Saß, Mahmoud Sheiko, Karim Krichen, Ahmed Merchaoui
 
 ## Projektbeschreibung
 
