@@ -13,16 +13,13 @@ Ernährungsweisen, Allergien und Unverträglichkeiten.
 Durch personalisierte Filter, übersichtliche Gerichtsinformationen
 und eine Favoritenfunktion soll die Auswahl erleichtert werden.
 
-Das Projekt entsteht im Rahmen des Moduls Grundlagen der
-Mensch-Computer-Interaktion (GMCI) im Wintersemester 2026/27.
-
 ## Starten
 
 Keine Installation nötig:
 
 1. Repository herunterladen („Code → Download ZIP“) und entpacken
    oder klonen: `git clone <Link zu diesem Repository>`
-2. Die Datei `index.html` im Browser öffnen (Doppelklick).
+2. Die Datei `profile.html` im Browser öffnen (Doppelklick).
 
 Profil und Favoriten werden im Browser gespeichert (localStorage).
 Zum Zurücksetzen die Browserdaten der Seite löschen.
@@ -53,14 +50,9 @@ angepasst werden.
 
 **Umgesetzt:**
 
+- Projektstruktur
 - Persönliches Ernährungsprofil (Onboarding in 3 Schritten)
 - Filterung nach Ernährungsweisen und Allergenen
-- Sortierung nach Preis, Kalorien und Beliebtheit
-- Auswahl von Mensa und Tag
-- Detailansicht der Gerichte
-- Dish Match
-- Favoritenverwaltung mit nächstem Termin
-- Futti als unterstützendes Maskottchen
 
 **Noch nicht umgesetzt** (in der App mit „TO BE IMPLEMENTED“ markiert):
 
@@ -69,24 +61,35 @@ angepasst werden.
 - Gerichte selbst bewerten
 - Futti ausblenden
 - QR-Code an der Mensa
+- Sortierung nach Preis, Kalorien und Beliebtheit
+- Auswahl von Mensa und Tag
+- Detailansicht der Gerichte
+- Dish Match
+- Favoritenverwaltung mit nächstem Termin
+- Futti als unterstützendes Maskottchen
+
 
 ## Projektstruktur
 
-| Datei | Inhalt |
+| Datei / Ordner | Inhalt |
 |---|---|
+| `assets/` | Bilder und weitere Medien |
 | `index.html` | Startseite |
-| `onboarding.html` | Profil einrichten / ändern |
-| `speiseplan.html` | Speiseplan mit Filter und Sortierung |
-| `gericht.html` | Detailansicht eines Gerichts |
-| `dishmatch.html` | Dish Match |
-| `favoriten.html` | Favoriten |
-| `css/style.css` | Gestaltung |
+| `profile.html` | Profil einrichten und ändern |
+| `menu.html` | Speiseplan mit Filter und Sortierung |
+| `dish-match.html` | Dish Match |
+| `favorites.html` | Favoritenübersicht |
+| `css/style.css` | Allgemeine Gestaltung der Website |
+| `css/profile.css` | Gestaltung der Profileinrichtung |
+| `js/app.js` | Allgemeine Anwendungslogik |
 | `js/data.js` | Beispieldaten (Mensen, Gerichte, Speiseplan) |
-| `js/store.js` | Speichern von Profil und Favoriten |
-| `js/common.js` | Kopfzeile, Filterlogik, Futti |
+| `js/favorites.js` | Verwaltung der Favoriten |
+| `js/menu.js` | Anzeige, Filterung und Sortierung der Gerichte |
+| `js/profile.js` | Profileinrichtung und Speicherung |
+| `js/store.js` | Zentrale Speicherung von Daten |
+| `README.md` | Projektbeschreibung und Startanleitung |
 
 ## Technologien
-
 - HTML
 - CSS
 - JavaScript (ohne Frameworks)
@@ -94,6 +97,5 @@ angepasst werden.
 ## Entwicklungsstand
 
 Das Projekt befindet sich aktuell in der ersten Phase
-des Software-Prototypings (Woche 4). Alle Seiten und die
-Navigation sind vorhanden; noch nicht alle geplanten
+des Software-Prototypings (Woche 4). noch nicht alle geplanten
 Funktionen sind vollständig implementiert.
