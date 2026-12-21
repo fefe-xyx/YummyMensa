@@ -24,9 +24,6 @@ Keine Installation nötig:
    oder klonen: `git clone <Link zu diesem Repository>`
 2. Die Datei `index.html` im Browser öffnen (Doppelklick).
 
-Optional mit lokalem Server: im Projektordner `python3 -m http.server`
-ausführen und `http://localhost:8000` öffnen.
-
 Profil und Favoriten werden im Browser gespeichert (localStorage).
 Zum Zurücksetzen die Browserdaten der Seite löschen.
 
