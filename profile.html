@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YummyMensa - Profil</title>
+    <link rel="stylesheet" href="css/profile.css">
+    <script src="js/profile.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <a href="index.html">YummyMensa</a>
+    </header>
+
+    <main>
+        <div class="profile-container">
+
+            <p id="progress">Schritt 1 von 3</p>
+
+            <form id="profile-form">
+
+                <section class="profile-step">
+                    <h2>Wie ernährst du dich?</h2>
+                    <p>Wähle deine Ernährungsweise aus.</p>
+
+                    <label class="option">
+                        <input type="radio" name="diet" value="vegan">
+                        Vegan
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="diet" value="vegetarian">
+                        Vegetarisch
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="diet" value="halal">
+                        Halal
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="diet" value="none" checked>
+                        Keine Einschränkungen
+                    </label>
+                </section>
+
+                <section class="profile-step" hidden>
+                    <h2>Was möchtest du vermeiden?</h2>
+                    <p>Du kannst mehrere Allergene auswählen.</p>
+
+                    <label class="option">
+                        <input type="checkbox" name="allergens" value="nuts">
+                        Nüsse
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="allergens" value="lactose">
+                        Laktose
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="allergens" value="gluten">
+                        Gluten
+                    </label>
+
+                    <label class="option">
+                        <input type="checkbox" name="allergens" value="egg">
+                        Ei
+                    </label>
+
+                    <p>Ohne Auswahl kannst du direkt weitergehen.</p>
+                </section>
+
+                <section class="profile-step" hidden>
+                    <h2>Was ist dein Status?</h2>
+                    <p>Damit können dir passende Preise angezeigt werden.</p>
+
+                    <label class="option">
+                        <input type="radio" name="status" value="student" checked>
+                        Student
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="status" value="employee">
+                        Mitarbeiter
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="status" value="guest">
+                        Gast
+                    </label>
+                </section>
+
+                <div class="profile-navigation">
+                    <button type="button" id="back-btn" hidden>
+                        Zurück
+                    </button>
+
+                    <button type="button" id="next-btn">
+                        Weiter
+                    </button>
+
+                    <button type="submit" id="save-btn" hidden>
+                        Profil speichern
+                    </button>
+                </div>
+
+            </form>
+        </div>
+
+        <p class="hint">
+            Deine Einstellungen kannst du jederzeit ändern.
+        </p>
+    </main>
+
+</body>
+</html>
